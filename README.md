@@ -1,1 +1,1 @@
-Test gh webhook. 
+Test gh webhook
